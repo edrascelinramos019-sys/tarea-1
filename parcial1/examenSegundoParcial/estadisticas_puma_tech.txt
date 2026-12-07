@@ -1,0 +1,23 @@
+
+==================================================
+      ESTADISTICAS DEL DIA - PUMA TECH STORE
+==================================================
+1.  Producto mas vendido: iPhone Puma i13 (1 unidades)
+2.  Producto menos vendido: Smartphone Puma A55 (0 unidades)
+3.  Ganancia por categoria:
+      - Celulares   : L.18720.00
+      - Laptops     : L.0.00
+      - Tablets     : L.0.00
+      - Accesorios  : L.336.00
+4.  Total descuentos: L.794.00
+5.  Total ISV: L.2858.40
+6.  Total vendido: L.21476.11 / $812.87
+7.  Metodo de pago mas utilizado: Transferencia (1 veces)
+8.  Producto con mayor ingreso: iPhone Puma i13 (L.18720.00)
+9.  Producto con mayor descuento acumulado: iPhone Puma i13 (L.780.00)
+10. Producto con menor inventario restante: PumaGamer X (6 unidades)
+11. Total de puntos generados: 265
+12. Total de puntos canjeados: 0
+13. Total recargos por tarjeta: L.0.00
+14. Total descuentos financieros: L.438.29
+==================================================
